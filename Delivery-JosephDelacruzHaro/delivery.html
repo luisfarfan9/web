@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brasa Criolla | Delivery y Pedidos</title>
+    <link rel="stylesheet" href="css/estilos.css">
+     <link rel="icon" href="../Logo_polleria/IconoPollo.ico">
+</head>
+<body>
+    <header>
+        <div id="logo-header">
+            <a href="../index.html">
+                <img src="../Logo_polleria/BrasaCriolla.png" alt="Logo Brasa Criolla">
+            </a>
+        </div>
+        <nav id="menu1">
+            <a href="../Quienes somos carta/carta.html">CARTA</a>
+            <a href="..//pc 4/index.html">PROMOCIONES</a>
+            <a href="delivery.html" class="activo-nav">ORDENA AQUI</a>
+            <a href="../Ingresar-Usuario/ingresar.html" class="btn-sesion">INGRESAR</a>
+        </nav>
+    </header>
+
+    <main class="contenedor-principal">
+        <!-- Encabezado de seccion -->
+        <section class="seccion-titulo">
+            <span class="etiqueta-superior">DELIVERY EN SAN JUAN DE MIRAFLORES</span>
+            <h1>ZONA DE DELIVERY Y PEDIDOS</h1>
+            <p>Pide tu pollo a la brasa recien salido del horno, con papas crocantes y cremas de la casa directo a la puerta de tu hogar.</p>
+        </section>
+
+        <section class="pasos-delivery">
+            <div class="paso-card">
+                <span class="paso-numero">01</span>
+                <h3>Elige tu combo</h3>
+                <p>Selecciona tu presentacion favorita, guarniciones y cremas en el formulario.</p>
+            </div>
+            <div class="paso-card">
+                <span class="paso-numero">02</span>
+                <h3>Preparacion al momento</h3>
+                <p>Empacamos tu pedido en envases termicos para mantener el calor y la crocancia.</p>
+            </div>
+            <div class="paso-card">
+                <span class="paso-numero">03</span>
+                <h3>Entrega en 30 - 45 min</h3>
+                <p>Nuestro motorizado llega directo a tu direccion en todo San Juan de Miraflores.</p>
+            </div>
+        </section>
+
+        <div class="delivery-grid">
+            <!-- Formulario de pedido -->
+            <section class="formulario-caja">
+                <h2>Formulario de Pedido</h2>
+                <p class="subtexto-caja">Completa tus datos para registrar tu orden inmediata.</p>
+                <form action="detalle-delivery.html" method="get">
+                    <label for="nombre">Nombre y Apellidos:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Joseph De La Cruz" required>
+
+                    <label for="direccion">Direccion de Entrega:</label>
+                    <input type="text" id="direccion" name="direccion" placeholder="Av. / Calle, numero y referencia" required>
+
+                    <label for="zona">Zona / Sector en SJM:</label>
+                    <select id="zona" name="zona">
+                        <option value="pamplona-alta">Pamplona Alta / Rinconada</option>
+                        <option value="ciudad-de-dios">Ciudad de Dios / Av. Los Heroes</option>
+                        <option value="san-juan-zona-a-d">Zona A, B, C y D - SJM</option>
+                        <option value="maria-auxiliadora">Av. Miguel Iglesias / Maria Auxiliadora</option>
+                        <option value="colindantes">Zonas colindantes (Surco / VMT)</option>
+                    </select>
+
+                    <label for="telefono">Telefono / WhatsApp:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="987 654 321" required>
+
+                    <label for="combo">Selecciona tu Combo:</label>
+                    <select id="combo" name="combo">
+                        <option value="1">1 Pollo Entero + Papas + Ensalada + Cremas (S/ 65.00)</option>
+                        <option value="2">Combo Familiar: 1 Pollo + 1/4 + Papas + Gaseosa 1.5L (S/ 79.00)</option>
+                        <option value="3">1/2 Pollo + Papas + Ensalada (S/ 35.00)</option>
+                        <option value="4">1/4 de Pollo + Papas + Cremas (S/ 19.00)</option>
+                    </select>
+
+                    <label for="pago">Metodo de Pago:</label>
+                    <select id="pago" name="pago">
+                        <option value="yape-plin">Yape / Plin (contra entrega)</option>
+                        <option value="efectivo">Efectivo contra entrega</option>
+                        <option value="tarjeta">POS Tarjeta Debito / Credito</option>
+                    </select>
+
+                    <label for="notas">Indicaciones adicionales (opcional):</label>
+                    <textarea id="notas" name="notas" rows="3" placeholder="Ej. Sin aji, casa de rejas negras, vuelto de S/ 100..."></textarea>
+
+                    <button type="submit" class="btn-enviar">Registrar Pedido</button>
+                </form>
+            </section>
+
+            <section class="info-caja">
+                <h2>Cobertura de Reparto</h2>
+                <p>Realizamos envios a todo <strong>San Juan de Miraflores</strong> y zonas colindantes dentro de nuestro horario de atencion: <strong>Lunes a Domingo de 12:00 pm a 11:00 pm</strong>.</p>
+                
+                <div class="mapa-visual">
+                    <div class="mapa-contenido">
+                        <h3>Radio de Cobertura Activo</h3>
+                        <ul>
+                            <li><strong>Zona Norte:</strong> Pamplona Alta, Rinconada y alrededores.</li>
+                            <li><strong>Zona Centro:</strong> Ciudad de Dios, Av. Los Heroes y Zona A-D.</li>
+                            <li><strong>Zona Sur:</strong> Av. Miguel Iglesias, Pedro Miotta y limites con VMT/Surco.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="detalles-tiempo">
+                    <p><strong>Tiempo estimado:</strong> 30 a 45 minutos segun distancia y trafico.</p>
+                    <p><strong>Costo de delivery:</strong> <strong>GRATIS</strong> por compras mayores a S/ 50.00 (pedidos menores: S/ 5.00).</p>
+                    <p><strong>Pedidos telefonicos:</strong> (01) 555-0199 | WhatsApp: +51 987 654 321</p>
+                </div>
+
+                <div class="caja-boton-extra">
+                    <p>¿Quieres revisar tarifas detalladas por sector, politicas de empaque termico y preguntas frecuentes?</p>
+                    <a href="detalle-delivery.html" class="btn-secundario">Ver Guia Completa de Delivery y Tarifas -></a>
+                </div>
+            </section>
+        </div>
+
+        
+        <section class="garantia-delivery">
+            <div class="garantia-item">
+                <h3>Empaque Termico Sellado</h3>
+                <p>Utilizamos cajas ventiladas para que las papas fritas no se humedezcan y el pollo llegue dorado y caliente.</p>
+            </div>
+            <div class="garantia-item">
+                <h3>Pagos Flexibles en Puerta</h3>
+                <p>Aceptamos Yape, Plin, tarjetas Visa/Mastercard con POS inalambrico y pago en efectivo.</p>
+            </div>
+            <div class="garantia-item">
+                <h3>Cremas Frescas del Dia</h3>
+                <p>Todos los pedidos incluyen aji pollero de la casa, mayonesa artesanal, vinagreta y ketchup en envases individuales.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <section id="contenedor-footer">
+            <div class="footer-columna">
+                <div id="footer-logo">
+                    <a href="../index.html">
+                        <img src="../Logo_polleria/BrasaCriolla.png" alt="Logo Brasa Criolla" width="180">
+                    </a>
+                </div>
+                <div class="redes-circulos">
+                    <a href="https://facebook.com" target="_blank" class="icon">
+                        <img src="../iconos/facebook2.png" alt="Facebook">
+                    </a>
+                    <a href="https://instagram.com" target="_blank" class="icon">
+                        <img src="../iconos/instagram2.png" alt="Instagram">
+                    </a>
+                    <a href="https://tiktok.com" target="_blank" class="icon">
+                        <img src="../iconos/tik tok2.png" alt="TikTok">
+                    </a>
+                </div>
+            </div>
+
+            <section class="footer-columna">
+                <h3>NUESTRA CARTA</h3>
+                <ul>
+                    <li><a href="..//pc 4/index.html">Combos</a></li>
+                    <li><a href="../Quienes somos carta/carta.html">Pollos</a></li>
+                    <li><a href="../Quienes somos carta/carta.html">Parrillas</a></li>
+                    <li><a href="../Quienes somos carta/carta.html">Guarniciones</a></li>
+                    <li><a href="../Quienes somos carta/carta.html">Bebidas y postres</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-columna">
+                <h3>ATENCION Y CONTACTO</h3>
+                <p>Pedidos: (01) 555-0199</p>
+                <p>WhatsApp: +51 987 654 321</p>
+                <p>Horario: Lunes a Domingo</p>
+                <p>12:00 pm - 11:00 pm</p>
+                <p><a href="../Quienes somos carta/index.html">Nosotros como Empresa</a></p>
+                <p><a href="../PA4_TRABAJO/pagina_trabajaCnosotros/index.html">Trabaja con Nosotros</a></p>
+            </section>
+
+            <section class="footer-columna">
+                <h3>MI CUENTA</h3>
+                <ul>
+                    <li><a href="../Ingresar-Usuario/ingresar.html">Mis datos</a></li>
+                    <li><a href="../Ingresar-Usuario/ingresar.html">Mis direcciones</a></li>
+                    <li><a href="../Ingresar-Usuario/ingresar.html">Mis pedidos</a></li>
+                </ul>
+            </section>
+        </section>
+        <div id="footer-derechos">
+            <p>© 2026, Brasa Criolla. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>

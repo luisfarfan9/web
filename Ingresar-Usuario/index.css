@@ -1,0 +1,308 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: ArchivoBlack;
+    src: url(../fonts/ArchivoBlack-Regular.ttf);
+}
+
+body {
+    background-color: #E9E2CC;
+    color: #3E0D02;
+}
+
+/* HEADER */
+header {
+    background-color: #3E0D02;
+    border-bottom: 3px solid #E89207;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 50px;
+    width: 100%;
+    box-shadow: 0 3px 12px;
+    padding-bottom: 30px;
+}
+#logo-header {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+}
+
+#logo-header img {
+    display: block;
+    width: 230px;
+}
+
+#menu1 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-family: ArchivoBlack;
+    font-size: 13px;
+}
+
+#menu1 a {
+    padding: 10px 14px;
+    color: #E9E2CC;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+#menu1 a:hover {
+    background-color: #901D1D;
+    color: white;
+}
+
+
+#menu1 .btn-sesion {
+    background-color: #E89207;
+    color: #3E0D02;
+}
+
+#menu1 .btn-sesion:hover {
+    background-color: #901D1D;
+    color: #E9E2CC;
+}
+
+/* Empuja el contenido debajo del header fijo */
+main {
+    margin-top: 120px;
+}
+
+/* CONTENEDOR PRINCIPAL DE INGRESAR */
+#main-ingresar {
+    background-color: #F4EFE1;
+    padding: clamp(40px, 7vw, 80px) 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+}
+
+#seccion-login {
+    width: 100%;
+    max-width: 460px;
+}
+
+.tarjeta-login {
+    background-color: #FFFFFF;
+    border: 2px solid #E89207;
+    border-radius: 12px;
+    padding: clamp(24px, 5vw, 38px) clamp(20px, 5vw, 32px);
+    box-shadow: 0 8px 24px rgba(62, 13, 2, 0.12);
+    text-align: center;
+}
+
+.tarjeta-login h1 {
+    font-family: ArchivoBlack, sans-serif;
+    font-size: clamp(26px, 6vw, 34px);
+    color: #3E0D02;
+    margin: 0 0 10px;
+    line-height: 1.15;
+}
+
+.subtitulo-login {
+    font-size: 14px;
+    color: #5A3A31;
+    margin: 0 0 24px;
+    line-height: 1.45;
+}
+
+/* Formulario */
+.formulario-login {
+    text-align: left;
+}
+
+.grupo-campo {
+    margin-bottom: 18px;
+}
+
+.grupo-campo label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color: #3E0D02;
+    margin-bottom: 6px;
+}
+
+.grupo-campo input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1.5px solid #D5C8B4;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #2B140E;
+    background-color: white;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.grupo-campo input:focus {
+    outline: none;
+    border-color: #E89207;
+    box-shadow: 0 0 0 3px rgba(232, 146, 7, 0.2);
+}
+
+.opciones-extra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 22px;
+    font-size: 13px;
+}
+.recordar-sesion {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #3E0D02;
+    cursor: pointer;
+}
+
+.olvido-password {
+    color: #901D1D;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.olvido-password:hover {
+    text-decoration: underline;
+}
+
+.btn-ingresar {
+    color: #3E0D02;
+    width: 100%;
+    background-color: #E89207;
+    border: none;
+    border-radius: 5px;
+    padding: 14px 20px;
+    font-family: ArchivoBlack;
+    font-size: 16px;
+    letter-spacing: 0.8px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn-ingresar:hover {
+    background-color: #3E0D02;
+    color: #E9E2CC;
+}
+
+.pie-tarjeta-login {
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px solid #EAE2D3;
+    font-size: 13px;
+    color: #5A3A31;
+}
+
+.pie-tarjeta-login a {
+    color: #901D1D;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.pie-tarjeta-login a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    background-color: #3E0D02;
+    color: #E9E2CC;
+    padding: 45px 20px;
+    margin-top: 30px;
+    border-top: 4px solid #E89207;
+    
+}
+
+#contenedor-footer {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+.footer-columna {
+    flex: 1;
+    min-width: 0;
+    
+}
+
+#footer-logo {
+    display: flex;
+    justify-content: center;
+    margin: 25px 0;
+}
+
+#footer-logo img {
+    display: block;
+    width: 230px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer-columna h3 {
+    font-family: ArchivoBlack;
+    font-size: 19px;
+    color: #E89207;
+    margin-bottom: 16px;
+}
+
+.footer-columna p,
+.footer-columna ul li {
+    font-size: 13px;
+    color: #E9E2CC;
+    list-style: none;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.footer-columna a {
+    color: #E9E2CC;
+    transition: color 0.2s;
+}
+
+.footer-columna a:hover {
+    color: #E89207;
+}
+
+.redes-circulos {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 8px;
+    margin-left: 70px;
+}
+
+.redes-circulos .icon img {
+    display: block;
+    border-radius: 50%;
+    padding: 0px;
+    border: 1px solid black;
+    width: 42px;
+}
+#footer-derechos {
+    width: 95%;
+    margin: 28px auto 0;
+    padding-top: 18px;
+    border-top: 2px solid rgba(233, 226, 204, 0.2);
+    text-align: left;
+}
+#footer-derechos p {
+    font-size: 15px;
+    margin: 0;
+}

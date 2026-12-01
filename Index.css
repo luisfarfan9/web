@@ -1,0 +1,342 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+@font-face {
+    font-family: ArchivoBlack;
+    src: url(fonts/ArchivoBlack-Regular.ttf);
+}
+@font-face {
+    font-family: Fredoka;
+    src: url(fonts/Fredoka-VariableFont_wdth\,wght.ttf);
+}
+
+body {
+    background-color: #E9E2CC;
+    color: #3E0D02;
+}
+
+/* header */
+header {
+    background-color: #3E0D02;
+    border-bottom: 3px solid #E89207;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 12px 50px;
+    width: 100%;
+    box-shadow: 0 3px 12px;
+    padding-bottom: 30px;
+}
+#logo-header {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+}
+
+#logo-header img {
+    display: block;
+    width: 230px;
+}
+
+#menu1{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-family: ArchivoBlack,Arial;
+    font-size: 13px;
+}
+
+#menu1 a {
+    padding: 10px 14px;
+    color: #E9E2CC;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+#menu1 a:hover {
+    background-color: #901D1D;
+    color: white;
+}
+
+#menu1 .btn-sesion {
+    background-color: #E89207;
+    color: #3E0D02;
+}
+
+#menu1 .btn-sesion:hover {
+    background-color: #901D1D;
+    color: #E9E2CC;
+}
+
+/*contenido hacia abajo*/
+main {
+    margin-top: 86px;
+}
+
+/*banner principal*/
+#ver-combos1{
+    background: linear-gradient(135deg, rgba(20, 5, 2, 0.72) 0%, rgba(62, 13, 2, 0.55) 60%, rgba(20, 5, 2, 0.75) 100%), url("imagenes/background1.jpg") center / cover no-repeat;
+    color: #E9E2CC;
+    text-align: center;
+    padding: 500px 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border-bottom: 4px solid #E89207;
+}
+
+.autentico-contenido{
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.etiqueta-textoP {
+    display: inline-block;
+    background-color: rgba(232, 146, 7, 0.2);
+    color: #E89207;
+    border: 1px solid #E89207;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 16px;
+}
+
+#ver-combos1 h1 {
+    font-family: Fredoka,Arial;
+    font-size: 89px;
+    line-height: 1.08;
+    margin-bottom: 24px;
+    color: #E9E2CC;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    display: flex;
+    flex-wrap: wrap;
+    letter-spacing: 3.5px
+}
+
+#ver-combos-familiares {
+    background-color: #E89207;
+    color: #3E0D02;
+    padding: 14px 26px;
+    font-family: ArchivoBlack;
+    font-size: 20px;
+    border-radius: 8px;
+    display: inline-block;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+#ver-combos-familiares:hover {
+    background-color: #E9E2CC;
+    color: #3E0D02;
+    transform: translateY(-2px);
+}
+
+/*seccion de promociones*/
+.seccion-promos {
+    padding: 55px 20px;
+    max-width: 1080px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.seccion-promos h2 {
+    font-family: Fredoka;
+    font-size: 26px;
+    margin-bottom: 35px;
+    color: #901D1D;
+}
+
+.articulo1-promo {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+article {
+    background-color: white;
+    border: 2px solid #E89207;
+    border-radius: 10px;
+    padding: 18px;
+    flex: 1 1 280px;
+    max-width: 340px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: 0 4px 12px rgba(144, 29, 29, 0.1);
+}
+.img-destacado img {
+    display: flex;
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+ 
+
+.titulo-articulo {
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-family: Fredoka;
+}
+.articulo-desc {
+    font-size: 13px;
+    color: #3E0D02;
+    line-height: 1.5;
+}
+.articulo-precio {
+    font-family: ArchivoBlack, Arial, sans-serif;
+    font-size: 16px;
+    color: #901D1D;
+    margin-top: auto;
+}
+
+.boton-compra {
+    background-color: #901D1D;
+    color: white;
+    padding: 11px;
+    border-radius: 6px;
+    text-align: center;
+    font-family: ArchivoBlack;
+    font-size: 12px;
+    display: block;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.boton-compra:hover {
+    background-color: #E89207;
+    color: #3E0D02;
+}
+
+/* seccion-preguntas frecuentes */
+.seccion-preguntas {
+    padding: 45px 20px 60px;
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.seccion-preguntas h2 {
+    font-family: Fredoka;
+    font-size: 35px;
+    margin-bottom: 34px;
+    color: #901D1D;
+    text-align: center;
+    letter-spacing: 0.8px;
+}
+
+.listado-preguntas {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 48px;
+}
+
+.item h3 {
+    font-family: Fredoka;
+    font-size: 17px;
+    font-weight: bold;
+    color: #3E0D02;
+    margin-bottom: 8px;
+}
+
+.item p {
+    font-family: Fredoka;
+    font-size: 14px;
+    color: #3E0D02;
+    line-height: 1.55;
+}
+
+/*footer*/
+
+footer {
+    background-color: #3E0D02;
+    color: #E9E2CC;
+    padding: 45px 20px;
+    margin-top: 30px;
+    border-top: 4px solid #E89207;
+}
+#contenedor-footer {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+.footer-columna {
+    flex: 1;
+    min-width: 0;
+}
+
+#footer-logo {
+    display: flex;
+    justify-content: center;
+    margin: 25px 0;
+}
+#footer-logo img {
+    display: block;
+    width: 230px;
+    display: flex;
+}
+.footer-columna h3 {
+    font-family: ArchivoBlack,Arial;
+    font-size: 19px;
+    color: #E89207;
+    margin-bottom: 16px;
+}
+.footer-columna p,
+.footer-columna ul li {
+    font-size: 13px;
+    color: #E9E2CC;
+    list-style: none;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+.footer-columna a {
+    color: #E9E2CC;
+    transition: color 0.2s;
+}
+.footer-columna a:hover {
+    color: #E89207;
+}
+
+.redes-circulos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-left: 0;
+}
+
+.redes-circulos .icon img {
+    display: block;
+    border-radius: 50%;
+    padding: 0px;
+    border: 1px solid black;
+    width: 42px;
+}
+#footer-derechos {
+    width: 95%;
+    margin: 28px auto 0;
+    padding-top: 18px;
+    border-top: 2px solid rgba(233, 226, 204, 0.2);
+    text-align: left;
+}
+#footer-derechos p {
+    font-size: 15px;
+    margin: 0;
+}
